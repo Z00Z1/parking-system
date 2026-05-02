@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parking Dashboard</title>
+    <script src="https://cdn.socket.io/4.0.0/socket.io.min.js"></script>
+
+    <style>
+        button {
+            padding: 10px;
+            margin: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<h2>🚗 Campus Parking Dashboard</h2>
+<h3>User: {{ user }}</h3>
+<hr>
+
+<div id="parking"></div>
+
+<script>
+    const currentUser = "{{ user }}";
+</script>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
